@@ -1,0 +1,22 @@
+Customer Message 1:
+“My order still hasn’t arrived and it’s been 2 weeks!”
+
+Tone Detected: Frustrated / Angry
+Response: I’m really sorry your order hasn’t arrived yet — I understand how disappointing it is to wait this long. I’ll sort this out for you right away and make sure you receive your order as quickly as possible.
+Next Step for Customer: Please share your order number so I can check the delivery status immediately.
+
+
+Customer Message 2:
+“I received a different product from what I ordered. This is unacceptable.”
+
+Tone Detected: Frustrated / Angry
+Response: I’m truly sorry you received a different product than what you ordered. I understand how upsetting this must be and I appreciate you bringing it to our attention. I will get this corrected for you right away with no trouble on your side.
+Next Step for Customer: Please share your order number and a photo of the product you received so I can arrange an exchange or replacement immediately.
+
+
+Customer Message 3:
+“Hey, just checking when my package will be shipped. No hurry.”
+
+Tone Detected: Neutral / Friendly
+Response: Thank you for reaching out! I’m happy to check the shipment status for you. Your order is being processed and we’ll make sure it’s shipped as soon as possible. I appreciate your patience and I’m here if you need any updates along the way.
+Next Step for Customer: Please share your order number so I can provide the exact shipping date.
